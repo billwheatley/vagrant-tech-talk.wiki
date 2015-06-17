@@ -13,6 +13,8 @@ Run:
 `dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms`
 
 `dnf install VirtualBox`
+
+`usermod -a -G vboxusers yourUserName`
 ## Vagrant
 ### Fedora 22
 `dnf install vagrant`
