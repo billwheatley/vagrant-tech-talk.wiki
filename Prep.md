@@ -8,13 +8,17 @@ For Reference See: [http://www.if-not-true-then-false.com/2010/install-virtualbo
 
 Run:
 
-`wget http://download.virtualbox.org/virtualbox/rpm/fedora/virtualbox.repo`
+`cd /etc/yum.repos.d/`
+
+`sudo wget http://download.virtualbox.org/virtualbox/rpm/fedora/virtualbox.repo`
 
 `dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms`
 
 `dnf install VirtualBox`
 
 `usermod -a -G vboxusers yourUserName`
+
+`systemctl -l status systemd-modules-load`
 ## Vagrant
 ### Fedora 22
 `dnf install vagrant`
