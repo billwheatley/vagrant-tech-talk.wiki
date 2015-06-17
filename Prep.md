@@ -10,3 +10,6 @@ Run:
 dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms
 dnf install VirtualBox
 `
+## Vagrant
+### Fedora 22
+`dnf install vagrant`
