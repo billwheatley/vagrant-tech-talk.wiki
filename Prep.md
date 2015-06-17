@@ -8,10 +8,9 @@ For Reference See: [http://www.if-not-true-then-false.com/2010/install-virtualbo
 
 Run:
 
-`wget http://download.virtualbox.org/virtualbox/rpm/fedora/virtualbox.repo
-dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms
-dnf install VirtualBox
-`
+`wget http://download.virtualbox.org/virtualbox/rpm/fedora/virtualbox.repo`
+`dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms`
+`dnf install VirtualBox`
 ## Vagrant
 ### Fedora 22
 `dnf install vagrant`
