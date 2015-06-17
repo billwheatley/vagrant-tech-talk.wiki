@@ -21,6 +21,8 @@ Run:
 `systemctl -l status systemd-modules-load`
 
 `wget http://download.virtualbox.org/virtualbox/4.3.28/Oracle_VM_VirtualBox_Extension_Pack-4.3.28-100309.vbox-extpack`
+
+`sudo VBoxManage extpack install Oracle_VM_VirtualBox_Extension_Pack-4.3.28-100309.vbox-extpack`
 ## Vagrant
 ### Fedora 22
 `dnf install vagrant`
