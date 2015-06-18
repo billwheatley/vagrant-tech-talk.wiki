@@ -9,8 +9,8 @@ Take note of this or print this section or on a different device pull up these i
 * Select the Security "Tab"
 * Select Virtualization from the options
 * Enable all virtualization options:
-** Intel Virtualization Technology [Enabled]
-** Intel VT-d Feature [Enabled]
+*  * Intel Virtualization Technology [Enabled]
+*  * Intel VT-d Feature [Enabled]
 
 ## Virtual Box
 Install Virtual Box
