@@ -15,8 +15,8 @@ Take note of this or print this section or on a different device pull up these i
 
 ## Virtual Box
 Install Virtual Box
-### Fedora 22
-_NOTE: Fedora 22 no longer uses yum, these instructions will not work with older Fedora Hosts_
+### Fedora
+_NOTE: Fedora 22 no longer uses yum instead uses dnf, make sure you run the command for your version of Fedora_
 
 For Reference See: [http://www.if-not-true-then-false.com/2010/install-virtualbox-with-yum-on-fedora-centos-red-hat-rhel/](http://www.if-not-true-then-false.com/2010/install-virtualbox-with-yum-on-fedora-centos-red-hat-rhel/)
 
@@ -26,8 +26,9 @@ Run:
 
 `sudo wget http://download.virtualbox.org/virtualbox/rpm/fedora/virtualbox.repo`
 
-`dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms`
+F22: `dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms`
 
+<F22: `yum install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms`
 `dnf install VirtualBox`
 
 `usermod -a -G vboxusers yourUserName`
