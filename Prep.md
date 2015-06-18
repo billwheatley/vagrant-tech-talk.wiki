@@ -11,6 +11,7 @@ Take note of this or print this section or on a different device pull up these i
 * Enable all virtualization options:
 ** Intel Virtualization Technology [Enabled]
 ** Intel VT-d Feature [Enabled]
+
 ## Virtual Box
 Install Virtual Box
 ### Fedora 22
