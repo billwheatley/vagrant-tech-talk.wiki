@@ -1,4 +1,16 @@
 # Host Install
+## VM BIOS Settings
+Take note of this or print this section or on a different device pull up these instructions.  The goal here is to make sure Virtualization settings have been enabled in your BIOS, these are often required settings in order to run VM images. NOTE: Your BIOS settings may vary
+
+* Reboot Your machine
+* Enter into your BIOS settings
+
+### Lenovo X1 Carbon (Other Lenovo's are similar)
+* Select the Security "Tab"
+* Select Virtualization from the options
+* Enable all virtualization options:
+** Intel Virtualization Technology [Enabled]
+** Intel VT-d Feature [Enabled]
 ## Virtual Box
 Install Virtual Box
 ### Fedora 22
