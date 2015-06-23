@@ -51,3 +51,7 @@ F22: `dnf install VirtualBox`
 F22: `dnf install vagrant`
 
 <=F21: `yum install vagrant`
+
+# Troubleshooting 
+## Fedora (or whatever distro) just upgraded my Kernel and now I can't 'vagrant up'
+systemd distro: `systemctl restart systemd-modules-load.service`
