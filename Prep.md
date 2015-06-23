@@ -47,6 +47,7 @@ F22: `dnf install VirtualBox`
 
 `sudo VBoxManage extpack install Oracle_VM_VirtualBox_Extension_Pack-4.3.28-100309.vbox-extpack`
 ## Vagrant
+Install Vagrant
 ### Fedora
 F22: `dnf install vagrant`
 
