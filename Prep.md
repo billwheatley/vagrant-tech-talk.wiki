@@ -23,7 +23,7 @@ _NOTE: if you are installing on RHEL <= 6.X the systemd command will not work in
 For Reference See: [http://www.if-not-true-then-false.com/2010/install-virtualbox-with-yum-on-fedora-centos-red-hat-rhel/](http://www.if-not-true-then-false.com/2010/install-virtualbox-with-yum-on-fedora-centos-red-hat-rhel/)
 
 ### Fedora Specific Instructions
-_NOTE: Fedora 22 no longer uses yum instead it uses dnf, make sure you run the command for your version of Fedora_
+_NOTE: Fedora 22 no longer uses **yum** instead it uses **dnf**, substitute **yum** for dnf if you are using an older version of Fedora_
 
 Run:
 
@@ -31,13 +31,9 @@ Run:
 
 `sudo wget http://download.virtualbox.org/virtualbox/rpm/fedora/virtualbox.repo`
 
-F22: `dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms`
+`dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms`
 
-<=F21: `yum install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms`
-
-F22: `dnf install VirtualBox`
-
-<=F21: `yum install VirtualBox`
+`dnf install VirtualBox`
 
 `usermod -a -G vboxusers yourUserName`
 
@@ -49,9 +45,7 @@ F22: `dnf install VirtualBox`
 ## Vagrant
 Install Vagrant
 ### Fedora
-F22: `dnf install vagrant`
-
-<=F21: `yum install vagrant`
+`dnf install vagrant`
 
 # Troubleshooting 
 ## Fedora (or whatever distro) just upgraded my Kernel and now I can't 'vagrant up'
