@@ -39,8 +39,6 @@ Run:
 
 `systemctl -l status systemd-modules-load`
 
-
-`vagrant plugin install vagrant-vbguest`
 ## Vagrant
 Install Vagrant
 ### Fedora
@@ -49,6 +47,8 @@ Install Vagrant
 `wget http://download.virtualbox.org/virtualbox/4.3.28/Oracle_VM_VirtualBox_Extension_Pack-4.3.28-100309.vbox-extpack`
 
 `sudo VBoxManage extpack install Oracle_VM_VirtualBox_Extension_Pack-4.3.28-100309.vbox-extpack`
+
+`vagrant plugin install vagrant-vbguest`
 
 # Troubleshooting 
 ## Fedora (or whatever distro) just upgraded my Kernel and now I can't 'vagrant up'
