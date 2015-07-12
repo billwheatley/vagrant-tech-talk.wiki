@@ -31,7 +31,7 @@ Run:
 
 `sudo wget http://download.virtualbox.org/virtualbox/rpm/fedora/virtualbox.repo`
 
-`dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms`
+`dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms ruby-devel`
 
 `dnf install VirtualBox`
 
@@ -42,6 +42,8 @@ Run:
 `wget http://download.virtualbox.org/virtualbox/4.3.28/Oracle_VM_VirtualBox_Extension_Pack-4.3.28-100309.vbox-extpack`
 
 `sudo VBoxManage extpack install Oracle_VM_VirtualBox_Extension_Pack-4.3.28-100309.vbox-extpack`
+
+`vagrant plugin install vagrant-vbguest`
 ## Vagrant
 Install Vagrant
 ### Fedora
