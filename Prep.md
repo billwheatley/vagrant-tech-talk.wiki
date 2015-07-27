@@ -50,6 +50,33 @@ Install Vagrant
 
 `vagrant plugin install vagrant-vbguest`
 
+### Vagrantfile
+In the dir you want to run out of 
+
+`git clone https://github.com/billwheatley/vagrant-tech-talk.git`
+
+`cd vagrant-tech-talk`
+
+Look at Vagrantfile. You may need to exit the values for 
+
+`vb.cpus`
+
+`vb.memory`
+
+It is recommended you commit half or less of CPUs/RAM. Edit this file based on your system specs. 
+
+This process will install all the packages needed for Gnome and can take up to an hour (but should be completely automated). 
+
+`vagrant up --provider virtualbox`
+
+After it completes run 
+
+`vagrant reload`
+
+If you get the gnome login prompt everything went fine. Password is 
+
+`vagrant`
+
 # Troubleshooting 
 ## Fedora (or whatever distro) just upgraded my Kernel and now I can't 'vagrant up'
 systemd distro: `systemctl restart systemd-modules-load.service`
