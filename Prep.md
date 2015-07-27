@@ -80,3 +80,10 @@ If you get the gnome login prompt everything went fine. Password is
 # Troubleshooting 
 ## Fedora (or whatever distro) just upgraded my Kernel and now I can't 'vagrant up'
 systemd distro: `systemctl restart systemd-modules-load.service`
+
+## Manual RPM Installation
+You can use the direct RPMs to install vagrant/virtualbox. Make sure the package manages versions are uninstalled:
+`sudo dnf remove vagrant virtualbox*`
+Then install the rpms:
+`sudo rpm -i http://download.virtualbox.org/virtualbox/5.0.0/VirtualBox-5.0-5.0.0_101573_fedora22-1.x86_64.rpm`
+`sudo rpm -i https://dl.bintray.com/mitchellh/vagrant/vagrant_1.7.4_x86_64.rpm`
