@@ -66,7 +66,7 @@ In the dir you want to run out of
 
 `cd vagrant-tech-talk`
 
-Look at Vagrantfile. You may need to exit the values for 
+Look at Vagrantfile. You may need to edit the values for 
 
 `vb.cpus`
 
@@ -89,6 +89,14 @@ If you get the gnome login prompt everything went fine. Password is
 # Troubleshooting 
 ## Fedora (or whatever distro) just upgraded my Kernel and now I can't 'vagrant up'
 systemd distro: `systemctl restart systemd-modules-load.service`
+
+## Vagrant up produces a number of attempts to have the host connect to the guest via ssh and continually timeout try (more then just a couple times)
+Make sure sshd is running on the guest machine: 
+Guest OS: `systemctrl start sshd.service`
+
+Once Host Connects to guest (completing vagrant up)
+
+Host OS: `vagrant provision`
 
 ## Manual RPM Installation
 You can use the direct RPMs to install vagrant/virtualbox. Make sure the package managed versions are uninstalled:
