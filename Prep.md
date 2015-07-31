@@ -91,7 +91,7 @@ If you get the gnome login prompt everything went fine. Password is
 systemd distro: `systemctl restart systemd-modules-load.service`
 
 ## Manual RPM Installation
-You can use the direct RPMs to install vagrant/virtualbox. Make sure the package manages versions are uninstalled:
+You can use the direct RPMs to install vagrant/virtualbox. Make sure the package managed versions are uninstalled:
 
 `sudo dnf remove vagrant virtualbox*`
 
