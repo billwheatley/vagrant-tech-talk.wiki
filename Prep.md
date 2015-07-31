@@ -56,7 +56,7 @@ http://www.vagrantup.com/downloads.html
 https://www.virtualbox.org/wiki/Downloads
 
 ### Vagrantfile
-After installing vagrant, install the the vagrant vbguest plugin
+After installing vagrant, install the the vagrant vbguest plugin (don't be on the redhat vpn when doing this, vagrant has a complicated network configuration and it will fail if you're on a vpn)
 
 `vagrant plugin install vagrant-vbguest`
 
