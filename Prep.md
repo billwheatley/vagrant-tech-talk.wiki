@@ -48,9 +48,18 @@ Install Vagrant
 
 `sudo VBoxManage extpack install Oracle_VM_VirtualBox_Extension_Pack-4.3.28-100309.vbox-extpack`
 
-`vagrant plugin install vagrant-vbguest`
+### OSX/Windows
+Install vagrant and Virtualbox here:
+
+http://www.vagrantup.com/downloads.html
+
+https://www.virtualbox.org/wiki/Downloads
 
 ### Vagrantfile
+After installing vagrant, install the the vagrant vbguest plugin
+
+`vagrant plugin install vagrant-vbguest`
+
 In the dir you want to run out of 
 
 `git clone https://github.com/billwheatley/vagrant-tech-talk.git`
