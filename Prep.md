@@ -31,18 +31,18 @@ Run:
 
 `sudo wget http://download.virtualbox.org/virtualbox/rpm/fedora/virtualbox.repo`
 
-`dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms ruby-devel`
+`sudo dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms ruby-devel`
 
-`dnf install VirtualBox`
+`sudo dnf install VirtualBox`
 
-`usermod -a -G vboxusers yourUserName`
+`sudo usermod -a -G vboxusers yourUserName`
 
-`systemctl -l status systemd-modules-load`
+`sudo systemctl -l status systemd-modules-load`
 
 ## Vagrant
 Install Vagrant
 ### Fedora
-`dnf install vagrant`
+`sudo dnf install vagrant`
 
 `wget http://download.virtualbox.org/virtualbox/4.3.28/Oracle_VM_VirtualBox_Extension_Pack-4.3.28-100309.vbox-extpack`
 
@@ -56,7 +56,7 @@ http://www.vagrantup.com/downloads.html
 https://www.virtualbox.org/wiki/Downloads
 
 ### Vagrantfile
-After installing vagrant, install the the vagrant vbguest plugin (don't be on the redhat vpn when doing this, vagrant has a complicated network configuration and it will fail if you're on a vpn)
+After installing vagrant, install the the vagrant vbguest plugin (don't be on the redhat vpn when doing this, vagrant has a complicated network configuration and it will fail if you're on a vpn). You'll need to install this plugin after every 'vagrant destroy' too.
 
 `vagrant plugin install vagrant-vbguest`
 
@@ -82,7 +82,7 @@ After it completes run
 
 `vagrant reload`
 
-If you get the gnome login prompt everything went fine. Password is 
+If you get the gnome login prompt everything and no errors related to mounting went fine. Password is 
 
 `vagrant`
 
