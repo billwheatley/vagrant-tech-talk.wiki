@@ -22,7 +22,7 @@ _NOTE: Your BIOS settings may vary_
 * _Intel VT-d Feature [Enabled]_
 * Press F10 and Save the BIOS Settings
 
-### Other BIOS Settings
+### Have a Different BIOS?
 Typically you are looking for a visualization security setting, it needs to be allowed / enabled and typically by default it is disabled.
 
 If you fail to set this correctly you will get a cryptic error on your first **vagrant up**
