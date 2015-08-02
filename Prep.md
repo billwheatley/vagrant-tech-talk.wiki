@@ -18,8 +18,6 @@ _NOTE: Your BIOS settings may vary_
 ## Virtual Box
 Install Virtual Box
 
-_NOTE: if you are installing on RHEL <= 6.X the systemd command will not work in the Fedora section, you will need to uses an init script instead, see the link below for more details_
-
 ### Non-Linux OS'es
 _NOTE: this was tested and the following instructions are for VirtualBox 4.3.x, VirtualBox 5.0.x is brand new and it is possible to complete the lab but you you are on your own for troubleshooting issues_
 
