@@ -5,9 +5,9 @@ Don't use this on Red Hat VPN or Red Hat Internal Network, Vagrant would require
 
 # Host Install
 ## Host BIOS Settings
-Take note of this or print this section or on a different device pull up these instructions.  
-
 You may need to update your BIOS settings for visualization, these are often required settings in order to run VM images on your host. 
+
+Take note of this or print this section or on a different device pull up these instructions.  
 
 _NOTE: Your BIOS settings may vary_
 
@@ -21,6 +21,16 @@ _NOTE: Your BIOS settings may vary_
 * _Intel Virtualization Technology [Enabled]_
 * _Intel VT-d Feature [Enabled]_
 * Press F10 and Save the BIOS Settings
+
+### Other BIOS Settings
+Typically you are looking for a visualization security setting, it needs to be allowed / enabled and typically by default it is disabled.
+
+If you fail to set this correctly you will get an error on your first vagrant up 
+
+## Tested Host OS'es
+* Fedora 22 (Bill)
+* Fedora 21 (Bill & Elliot), including a clean host OS install
+* OS X (Marshall - TBD)
 
 ## Virtual Box
 Install Virtual Box 4.3.x
@@ -111,7 +121,7 @@ On Host:
 
 `vagrant up --provider virtualbox`
 
-Give it about 5 minutes if everything is working correctly, sit back and relax and let vagrant & puppet configure an environment for a change, this may take over an hour (or longer for slower internet connections) some process are more verbose then others so if you don't see console messages for awhile don't fear and kill the process, wait for your prompt to return.
+Give it about 10 minutes (typically after the box downloads and a your guest additions are installed and the provisioning has started), then sit back and relax and let vagrant & puppet configure an environment for a change, this may take over an hour (or longer for slower internet connections) some process are more verbose then others so if you don't see console messages for awhile don't fear and kill the process, wait for your prompt to return.
 
 ## Post Vagrant Up
 
