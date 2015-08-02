@@ -16,15 +16,16 @@ _NOTE: Your BIOS settings may vary_
 * Press F10 and Save the BIOS Settings
 
 ## Virtual Box
-Install Virtual Box
+Install Virtual Box 4.3.x
 
-### Non-Linux OS'es
 _NOTE: this was tested and the following instructions are for VirtualBox 4.3.x, VirtualBox 5.0.x is brand new and it is possible to complete the lab but you you are on your own for troubleshooting issues_
 
+### Non-Linux OS'es
 [Download Virtualbox](https://www.virtualbox.org/wiki/Downloads)
 
+and install
 
-### Fedora 22 Specific Instructions (with VirtualBox 4.3.x)
+### Fedora 22 Specific Instructions (adaptable to Fedora 21 and earlier)
 _NOTE: Fedora 22 no longer uses **yum**, instead it uses a **yum** fork called **dnf**, you can substitute **yum** for **dnf** in most cases if you are using an older version of Fedora_
 
 Run:
