@@ -48,7 +48,7 @@ _If you get a kernel upgrade reboot your machine_
 `sudo systemctl -l status systemd-modules-load`
 
 ### Non Fedora 22 RHEL based distro instructions
-All other RHEL Distos go [here](http://www.if-not-true-then-false.com/2010/install-virtualbox-with-yum-on-fedora-centos-red-hat-rhel/) for **VirtualBox** installation
+All other RHEL based distos go [here](http://www.if-not-true-then-false.com/2010/install-virtualbox-with-yum-on-fedora-centos-red-hat-rhel/) for **VirtualBox** installation
 
 ## Vagrant
 Install Vagrant
