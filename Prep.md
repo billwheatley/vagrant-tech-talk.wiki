@@ -24,7 +24,7 @@ _NOTE: this was tested and the following instructions are for VirtualBox 4.3.x, 
 [Download Virtualbox](https://www.virtualbox.org/wiki/Downloads)
 
 
-### Fedora 22 Specific Instructions
+### Fedora 22 Specific Instructions (with VirtualBox 4.3.x)
 _NOTE: Fedora 22 no longer uses **yum**, instead it uses a **yum** fork called **dnf**, you can substitute **yum** for **dnf** in most cases if you are using an older version of Fedora_
 
 Run:
