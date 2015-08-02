@@ -46,7 +46,7 @@ _If you get a kernel upgrade reboot your machine_
 
 `sudo usermod -a -G vboxusers yourUserName`
 
-`sudo systemctl -l status systemd-modules-load`
+`sudo systemctl restart systemd-modules-load.service`
 
 ### Non Fedora 22 RHEL based distro instructions
 All other RHEL based distos go [here](http://www.if-not-true-then-false.com/2010/install-virtualbox-with-yum-on-fedora-centos-red-hat-rhel/) for **VirtualBox** installation
@@ -86,7 +86,7 @@ To get the lab's Vagrantfile cd to the dir you want to run this out of:
 `cd vagrant-tech-talk`
 
 ## Virtual Machine Memory Settings
-By default the VM will be configured for 4GB of memory. It is recommended you commit half or less of CPUs/RAM. 
+By default the VM will be configured for **4GB** of memory and **"4" CPUs**. It is recommended you commit 2-4 CPUs and 2-4 GBs, with the higher end preferable depending on your system limitations.
 
 Edit Vagrantfile file based on your system specs. Look for the following line need to edit the values for 
 
@@ -113,7 +113,7 @@ If you get the gnome login prompt everything and no errors related to mounting w
 
 # Troubleshooting 
 ## Fedora (or whatever distro) just upgraded my Kernel and now I can't 'vagrant up'
-systemd distro: `systemctl restart systemd-modules-load.service`
+systemd distro: `sudo systemctl restart systemd-modules-load.service`
 
 ## "Vagrant up" produces a number of attempts to have the host connect to the guest via ssh (more then just a couple times)
 Make sure sshd is running on the guest machine
@@ -124,7 +124,8 @@ Once Host Connects to guest (completing vagrant up)
 
 Host OS: `vagrant provision`
 
-## Manual RPM Installation
+## Manual RPM Installation for VirtualBox 5.0
+
 You can use the direct RPMs to install vagrant/virtualbox. Make sure the package managed versions are uninstalled:
 
 `sudo dnf remove vagrant virtualbox*`
