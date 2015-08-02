@@ -41,7 +41,7 @@ _If you get a kernel upgrade reboot your machine_
 
 `sudo dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms ruby-devel`
 
-`sudo dnf install VirtualBox`
+`sudo dnf install VirtualBox-4.3`
 
 `sudo usermod -a -G vboxusers yourUserName`
 
