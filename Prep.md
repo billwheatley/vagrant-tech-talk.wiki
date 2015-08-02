@@ -33,7 +33,7 @@ Run:
 
 `sudo wget http://download.virtualbox.org/virtualbox/rpm/fedora/virtualbox.repo`
 
-'sudo dnf clean all`
+`sudo dnf clean all`
 
 `sudo dnf upgrade`
 
