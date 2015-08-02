@@ -20,16 +20,14 @@ Install Virtual Box
 
 _NOTE: if you are installing on RHEL <= 6.X the systemd command will not work in the Fedora section, you will need to uses an init script instead, see the link below for more details_
 
-For Reference See: [http://www.if-not-true-then-false.com/2010/install-virtualbox-with-yum-on-fedora-centos-red-hat-rhel/](http://www.if-not-true-then-false.com/2010/install-virtualbox-with-yum-on-fedora-centos-red-hat-rhel/)
-
 ### Non-Linux OS'es
 _NOTE: this was tested and the following instructions are for VirtualBox 4.3.x, VirtualBox 5.0.x is brand new and it is possible to complete the lab but you you are on your own for troubleshooting issues_
 
 [Download Virtualbox](https://www.virtualbox.org/wiki/Downloads)
 
 
-### Fedora Specific Instructions
-_NOTE: Fedora 22 no longer uses **yum** instead it uses **dnf**, substitute **yum** for dnf if you are using an older version of Fedora_
+### Fedora 22 Specific Instructions
+_NOTE: Fedora 22 no longer uses **yum**, instead it uses a **yum** fork called **dnf**, you can substitute **yum** for **dnf** in most cases if you are using an older version of Fedora_
 
 Run:
 
@@ -37,7 +35,11 @@ Run:
 
 `sudo wget http://download.virtualbox.org/virtualbox/rpm/fedora/virtualbox.repo`
 
+'sudo dnf clean all`
+
 `sudo dnf upgrade`
+
+_If you get a kernel upgrade reboot your machine_
 
 `sudo dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms ruby-devel`
 
@@ -46,6 +48,9 @@ Run:
 `sudo usermod -a -G vboxusers yourUserName`
 
 `sudo systemctl -l status systemd-modules-load`
+
+### Non Fedora 22 RHEL based distro instructions
+All other RHEL Distos go [here](http://www.if-not-true-then-false.com/2010/install-virtualbox-with-yum-on-fedora-centos-red-hat-rhel/) for **VirtualBox** installation
 
 ## Vagrant
 Install Vagrant
