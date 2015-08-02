@@ -22,6 +22,12 @@ _NOTE: if you are installing on RHEL <= 6.X the systemd command will not work in
 
 For Reference See: [http://www.if-not-true-then-false.com/2010/install-virtualbox-with-yum-on-fedora-centos-red-hat-rhel/](http://www.if-not-true-then-false.com/2010/install-virtualbox-with-yum-on-fedora-centos-red-hat-rhel/)
 
+### Non-Linux OS'es
+_NOTE: this was tested and the following instructions are for VirtualBox 4.3.x, VirtualBox 5.0.x is brand new and it is possible to complete the lab but you you are on your own for troubleshooting issues_
+
+[Download Virtualbox](https://www.virtualbox.org/wiki/Downloads)
+
+
 ### Fedora Specific Instructions
 _NOTE: Fedora 22 no longer uses **yum** instead it uses **dnf**, substitute **yum** for dnf if you are using an older version of Fedora_
 
@@ -30,6 +36,8 @@ Run:
 `cd /etc/yum.repos.d/`
 
 `sudo wget http://download.virtualbox.org/virtualbox/rpm/fedora/virtualbox.repo`
+
+`sudo dnf upgrade`
 
 `sudo dnf install binutils gcc make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms ruby-devel`
 
