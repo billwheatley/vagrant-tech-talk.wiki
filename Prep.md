@@ -1,5 +1,7 @@
-# Bandwidth Warning
+# Network / Internet Warning
 The following instructions may download in excess of **2 GB** of data, plan on having a reliable high speed connection when following these instructions.
+
+Don't use this on Red Hat VPN or Red Hat Internal Network, Vagrant would require some complicated network configuration if you need to do this on something other then the Red Hat guest wireless or a plain old Internet Connection.  Also many client network configurations may have these same issue.
 
 # Host Install
 ## Host BIOS Settings
