@@ -20,7 +20,7 @@ Install Virtual Box 4.3.x
 
 _NOTE: this was tested and the following instructions are for VirtualBox 4.3.x, VirtualBox 5.0.x is brand new and it is possible to complete the lab but you you are on your own for troubleshooting issues_
 
-### Non-Linux OS'es
+### OS X / Windows 
 [Download Virtualbox](https://www.virtualbox.org/wiki/Downloads)
 
 and install
@@ -53,44 +53,55 @@ All other RHEL based distos go [here](http://www.if-not-true-then-false.com/2010
 
 ## Vagrant
 Install Vagrant
-### Fedora
+### Fedora (or other RHEL based distro)
 `sudo dnf install vagrant`
 
-`wget http://download.virtualbox.org/virtualbox/4.3.28/Oracle_VM_VirtualBox_Extension_Pack-4.3.28-100309.vbox-extpack`
+### OS X / Windows 
+Install vagrant [here] (http://www.vagrantup.com/downloads.html)
 
-`sudo VBoxManage extpack install Oracle_VM_VirtualBox_Extension_Pack-4.3.28-100309.vbox-extpack`
+## Download the Specific Extension Pack For your version of Virtual Box
+### On 8/2/2015 for the VirtualBox-4.3 package, Fedora 21/22 was on version 4.3.30
+`wget http://download.virtualbox.org/virtualbox/4.3.30/Oracle_VM_VirtualBox_Extension_Pack-4.3.30.vbox-extpack`
 
-### OSX/Windows
-Install vagrant and Virtualbox here:
+`sudo VBoxManage extpack install Oracle_VM_VirtualBox_Extension_Pack-4.3.30.vbox-extpack`
 
-http://www.vagrantup.com/downloads.html
+### Virtualbox version is something other then 4.3.30
+Find it the file with extension **.vbox-extpack** for your version by browsing for your version [here](http://download.virtualbox.org/virtualbox/) then select a .vbox-extpack file in that directory, you can adapt the instructions from above
 
-https://www.virtualbox.org/wiki/Downloads
+## vagrant-vbguest plug-in
+Install the the vagrant vbguest plugin 
+_NOTE: Don't be on the redhat vpn when doing this, vagrant has a complicated network configuration and it will fail if you're on a vpn)._
 
-### Vagrantfile
-After installing vagrant, install the the vagrant vbguest plugin (don't be on the redhat vpn when doing this, vagrant has a complicated network configuration and it will fail if you're on a vpn). You'll need to install this plugin after every 'vagrant destroy' too.
+_NOTE 2: You'll need to install this plugin after every 'vagrant destroy' too (just an FYI)._
 
 `vagrant plugin install vagrant-vbguest`
 
-In the dir you want to run out of 
+## Vagrantfile
+To get the lab's Vagrantfile cd to the dir you want to run this out of:
 
 `git clone https://github.com/billwheatley/vagrant-tech-talk.git`
 
 `cd vagrant-tech-talk`
 
-Look at Vagrantfile. You may need to edit the values for 
+## Virtual Machine Memory Settings
+By default the VM will be configured for 4GB of memory. It is recommended you commit half or less of CPUs/RAM. 
+
+Edit Vagrantfile file based on your system specs. Look for the following line need to edit the values for 
 
 `vb.cpus`
 
 `vb.memory`
 
-It is recommended you commit half or less of CPUs/RAM. Edit this file based on your system specs. 
+## The First 'vagrant up' and establishment of the lab baseline
+This process will install all the packages needed for base line lab install and can take up to 1 hour or longer depending on your network connection (but should be completely automated). 
 
-This process will install all the packages needed for Gnome and can take up to an hour (but should be completely automated). 
+**Capped Data Plan / Bandwidth Warning**: The following may download in excess of 2 GB data, plan on having a reliable high speed connection and preferably no data data cap on your connection
 
 `vagrant up --provider virtualbox`
 
-After it completes run 
+Now sit back and relax and let vagrant/puppet configure an environment for a change
+
+## Post Vagrant Up
 
 `vagrant reload`
 
