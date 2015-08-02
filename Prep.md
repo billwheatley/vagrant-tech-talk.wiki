@@ -25,7 +25,7 @@ _NOTE: Your BIOS settings may vary_
 ### Other BIOS Settings
 Typically you are looking for a visualization security setting, it needs to be allowed / enabled and typically by default it is disabled.
 
-If you fail to set this correctly you will get an error on your first vagrant up 
+If you fail to set this correctly you will get a cryptic error on your first **vagrant up**
 
 ## Tested Host OS'es
 * Fedora 22 (Bill)
