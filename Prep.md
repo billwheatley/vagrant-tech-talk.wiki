@@ -65,7 +65,7 @@ Install Vagrant
 Install vagrant [here] (http://www.vagrantup.com/downloads.html)
 
 ## Download the Specific Extension Pack For your version of Virtual Box
-### On 8/2/2015 for the VirtualBox-4.3 package, Fedora 21/22 was on version 4.3.30
+### VirtualBox-4.3 package on Fedora 21/22 was on version 4.3.30 (8/2/2015)
 cd to a temp directory
 
 `wget http://download.virtualbox.org/virtualbox/4.3.30/Oracle_VM_VirtualBox_Extension_Pack-4.3.30.vbox-extpack`
@@ -90,26 +90,26 @@ To get the lab's Vagrantfile cd to the dir you want to run this out of:
 
 `cd vagrant-tech-talk`
 
+# VM Config
 ## Virtual Machine Memory Settings
 By default the VM will be configured for **4GB** of memory and **"4" CPUs**. It is recommended you commit 2-4 CPUs and 2-4 GBs, with the higher end preferable depending on your system limitations.
 
-Edit Vagrantfile file based on your system specs. Look for the following line need to edit the values for 
+Edit Vagrantfile (cloned from git repo) based on your system specs. Look for the following line need to edit the values for 
 
 `vb.cpus`
 
 `vb.memory`
 
-# VM Config
 ## The First 'vagrant up' and establishment of the lab baseline
-This process will install all the packages needed for base line lab install and can take up to 1 hour or longer depending on your network connection (but should be completely automated). 
+This process will install all the packages needed for base line lab install.
 
-**Capped Data Plan / Bandwidth Warning**: The following may download large amounts of data, plan on having a reliable high speed connection.
+**Capped Data Plan / Bandwidth Warning**: The following may download large amounts of data, plan on having a reliable high speed connection. Also understand what this means to any data limits/caps you may have on your Internet connection/plan.
 
 On Host:
 
 `vagrant up --provider virtualbox`
 
-Give it about 5 minutes if everything is working correctly, sit back and relax and let vagrant/puppet configure an environment for a change, this may take over an hour (or longer for slower internet connections) some process are more verbose then others so if you don't see console messages for awhile don't fear and kill the process, wait for your prompt to return.
+Give it about 5 minutes if everything is working correctly, sit back and relax and let vagrant & puppet configure an environment for a change, this may take over an hour (or longer for slower internet connections) some process are more verbose then others so if you don't see console messages for awhile don't fear and kill the process, wait for your prompt to return.
 
 ## Post Vagrant Up
 
@@ -119,8 +119,11 @@ If you get the gnome login prompt everything and no errors related to mounting w
 
 `vagrant`
 
+# Linux Host System Update Notice Before Lab
+It is recommended that once you have a working environment unless that you have serious need to update your host system (dnf upgrade or yum update) before the lab you hold off, especially with Fedora being upstream the host configuration is fragile and heavily relies on kernel versions syncing up with VirtualBox versions.  
+
 # Troubleshooting 
-## Fedora (or whatever distro) just upgraded my Kernel and now I can't 'vagrant up'
+## Fedora Host (or whatever distro) just upgraded my Kernel and now I can't 'vagrant up'
 systemd distro: `sudo systemctl restart systemd-modules-load.service`
 
 ## "Vagrant up" produces a number of attempts to have the host connect to the guest via ssh (more then just a couple times)
