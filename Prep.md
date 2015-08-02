@@ -61,6 +61,8 @@ Install vagrant [here] (http://www.vagrantup.com/downloads.html)
 
 ## Download the Specific Extension Pack For your version of Virtual Box
 ### On 8/2/2015 for the VirtualBox-4.3 package, Fedora 21/22 was on version 4.3.30
+cd to a temp directory
+
 `wget http://download.virtualbox.org/virtualbox/4.3.30/Oracle_VM_VirtualBox_Extension_Pack-4.3.30.vbox-extpack`
 
 `sudo VBoxManage extpack install Oracle_VM_VirtualBox_Extension_Pack-4.3.30.vbox-extpack`
