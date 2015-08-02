@@ -1,6 +1,11 @@
+# Bandwidth Warning
+The following instructions may download in excess of **2 GB** of data, plan on having a reliable high speed connection when following these instructions.
+
 # Host Install
-## VM BIOS Settings
-Take note of this or print this section or on a different device pull up these instructions.  The goal here is to make sure Virtualization settings have been enabled in your BIOS, these are often required settings in order to run VM images on your host. 
+## Host BIOS Settings
+Take note of this or print this section or on a different device pull up these instructions.  
+
+You may need to update your BIOS settings for visualization, these are often required settings in order to run VM images on your host. 
 
 _NOTE: Your BIOS settings may vary_
 
@@ -94,14 +99,17 @@ Edit Vagrantfile file based on your system specs. Look for the following line ne
 
 `vb.memory`
 
+# VM Config
 ## The First 'vagrant up' and establishment of the lab baseline
 This process will install all the packages needed for base line lab install and can take up to 1 hour or longer depending on your network connection (but should be completely automated). 
 
-**Capped Data Plan / Bandwidth Warning**: The following may download in excess of 2 GB data, plan on having a reliable high speed connection and preferably no data data cap on your connection
+**Capped Data Plan / Bandwidth Warning**: The following may download large amounts of data, plan on having a reliable high speed connection.
+
+On Host:
 
 `vagrant up --provider virtualbox`
 
-Now sit back and relax and let vagrant/puppet configure an environment for a change
+Give it about 5 minutes if everything is working correctly, sit back and relax and let vagrant/puppet configure an environment for a change, this may take over an hour (or longer for slower internet connections) some process are more verbose then others so if you don't see console messages for awhile don't fear and kill the process, wait for your prompt to return.
 
 ## Post Vagrant Up
 
