@@ -1,1 +1,1 @@
-Moved to [https://github.com/billwheatley/vagrant-tech-talk/wiki/Pre-Lab-Preperation](https://github.com/billwheatley/vagrant-tech-talk/wiki/Pre-Lab-Preperation)
+Moved to [https://github.com/billwheatley/vagrant-tech-talk/wiki/Vagrant---VirtualBox-Base-Line](https://github.com/billwheatley/vagrant-tech-talk/wiki/Vagrant---VirtualBox-Base-Line)
