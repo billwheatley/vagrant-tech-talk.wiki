@@ -7,7 +7,7 @@ Don't use this on Red Hat VPN or Red Hat Internal Network, Vagrant would require
 NOTE: these instructions are heavily based on Linux hosts (specifically Fedora 22), some instructions may have to be modified for a given OS but should be obvious.
  
 ## Host BIOS Settings
-You may need to update your BIOS settings for visualization, these are often required settings in order to run VM images on your host. 
+You may need to update your BIOS settings for virtualization, these are often required settings in order to run VM images on your host. 
 
 Take note of this or print this section or on a different device pull up these instructions.  
 
