@@ -40,7 +40,7 @@ Install Virtual Box 4.3.x
 _NOTE: this was tested and the following instructions are for VirtualBox 4.3.x, VirtualBox 5.0.x is brand new and it is possible to complete the lab but you you are on your own for troubleshooting issues_
 
 ### OS X / Windows 
-[Download Virtualbox](https://www.virtualbox.org/wiki/Downloads)
+[Download Virtualbox](https://www.virtualbox.org/wiki/Downloads) (4.3.x is supported by these instructions)
 
 and install
 
