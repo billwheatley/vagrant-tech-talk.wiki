@@ -18,8 +18,8 @@ Email Bill Wheatley and Elliott Sperlazza
 #Prep For Richmond Meeting
 Those doing the lab in person in Richmond because of Internet bandwidth restrictions at our meeting location, it is recommended you download some big artifacts you may need (NOTE: These are for the VM, it does not matter if you have them installed on the host)
 
-  Download [Jboss developer studio](https://access.redhat.com/jbossnetwork/restricted/softwareDownload.html?softwareId=36763&product=jbossdeveloperstudio) 
+  Download [JBoss developer studio](https://access.redhat.com/jbossnetwork/restricted/softwareDownload.html?softwareId=36763&product=jbossdeveloperstudio) 
 
-  Download [Jboss EAP](https://access.redhat.com/jbossnetwork/restricted/softwareDownload.html?softwareId=37393)
+  Download [JBoss EAP](https://access.redhat.com/jbossnetwork/restricted/softwareDownload.html?softwareId=37393)
 
   Download [Oracle JDK RPM](http://download.oracle.com/otn-pub/java/jdk/8u51-b16/jdk-8u51-linux-i586.rpm) 
