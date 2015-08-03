@@ -23,7 +23,7 @@ _NOTE: Your BIOS settings may vary_
 * Press F10 and Save the BIOS Settings
 
 ### Have a Different BIOS?
-Typically you are looking for a visualization security setting, it needs to be allowed / enabled and typically by default it is disabled.
+Typically you are looking for a virtualization security setting, it needs to be allowed / enabled and typically by default it is disabled.
 
 If you fail to set this correctly you will get a cryptic error on your first **vagrant up**
 
@@ -57,7 +57,7 @@ Run:
 
 `sudo dnf upgrade`
 
-_If you get a kernel upgrade reboot your machine_
+_If you get a kernel upgrade reboot your machine and pick up here_
 
 `sudo dnf install binutils gcc gcc-c++ make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms ruby-devel`
 
@@ -67,12 +67,13 @@ _If you get a kernel upgrade reboot your machine_
 
 `sudo systemctl restart systemd-modules-load.service`
 
-### Non Fedora 22 RHEL based distro instructions
+### Fedora < 22 / RHEL / CentOS distro instructions
 All other RHEL based distos go [here](http://www.if-not-true-then-false.com/2010/install-virtualbox-with-yum-on-fedora-centos-red-hat-rhel/) for **VirtualBox** installation
 
 ## Vagrant
 Install Vagrant
-### Fedora (or other RHEL based distro)
+
+### Fedora 22 (or other RHEL based distro, use 'yum')
 `sudo dnf install vagrant`
 
 ### OS X / Windows 
@@ -117,7 +118,7 @@ Edit Vagrantfile (cloned from git repo) based on your system specs. Look for the
 ## The First 'vagrant up' and establishment of the lab baseline
 This process will install all the packages needed for base line lab install.
 
-**Capped Data Plan / Bandwidth Warning**: The following may download large amounts of data, plan on having a reliable high speed connection. Also understand what this means to any data limits/caps you may have on your Internet connection/plan.
+**Capped Data Plan / Bandwidth Warning**: The following may download large amounts of data, plan on having a reliable high speed connection. Also understand what this means to any data limits/caps you may have on your Internet connection.
 
 On Host:
 
@@ -149,7 +150,7 @@ Once Host Connects to guest (completing vagrant up)
 
 Host OS: `vagrant provision`
 
-## Manual RPM Installation for VirtualBox 5.0
+## Linux Manual RPM Installation for VirtualBox 5.0 (if your adventurous)
 
 You can use the direct RPMs to install vagrant/virtualbox. Make sure the package managed versions are uninstalled:
 
