@@ -124,7 +124,7 @@ Edit Vagrantfile (cloned from git repo) based on your system specs. Look for the
 
 `vb.memory`
 
-## The First 'vagrant up' and establishment of the lab baseline
+## The first 'vagrant up' and establishment of the lab baseline
 This process will install all the packages needed for base line lab install.
 
 **Capped Data Plan / Bandwidth Warning**: The following may download large amounts of data, plan on having a reliable high speed connection. Also understand what this means to any data limits/caps you may have on your Internet connection.
