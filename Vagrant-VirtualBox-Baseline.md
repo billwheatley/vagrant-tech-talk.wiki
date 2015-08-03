@@ -96,6 +96,7 @@ Find it the file with extension **.vbox-extpack** for your version by browsing f
 
 ## vagrant-vbguest plug-in
 Install the the vagrant vbguest plugin 
+
 _NOTE: Don't be on the redhat vpn when doing this, vagrant has a complicated network configuration and it will fail if you're on a vpn)._
 
 _NOTE 2: You'll need to install this plugin after every 'vagrant destroy' too (just an FYI)._
