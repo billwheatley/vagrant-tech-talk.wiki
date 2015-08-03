@@ -32,7 +32,7 @@ The Following host OS'es have been tested with these instructions.  If you don't
 
 * Fedora 22 (Bill)
 * Fedora 21 (Bill & Elliot), including a clean host OS install
-* OS X (Marshall - TBD)
+* OS X (Marshall - Soon)
 
 ## Virtual Box
 Install Virtual Box 4.3.x
