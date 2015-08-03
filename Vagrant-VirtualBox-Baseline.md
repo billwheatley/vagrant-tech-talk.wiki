@@ -4,6 +4,8 @@ The following instructions may download in excess of **2 GB** of data, plan on h
 Don't use this on Red Hat VPN or Red Hat Internal Network, Vagrant would require some complicated network configuration if you need to do this on something other then the Red Hat guest wireless or a plain old Internet Connection.  Also many client network configurations may have these same issue.
 
 # Host Install
+NOTE: these instructions are heavily based on Linux hosts (specifically Fedora 22), some instructions may have to be modified for a given OS but should be obvious.
+ 
 ## Host BIOS Settings
 You may need to update your BIOS settings for visualization, these are often required settings in order to run VM images on your host. 
 
