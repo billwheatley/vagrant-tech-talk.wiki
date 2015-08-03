@@ -65,6 +65,8 @@ _If you get a kernel upgrade reboot your machine and pick up here_
 
 `sudo dnf install VirtualBox-4.3`
 
+_Take Note of the specific version of virtual box that is downloaded (ex: 4.3.30)_
+
 `sudo usermod -a -G vboxusers yourUserName`
 
 `sudo systemctl restart systemd-modules-load.service`
