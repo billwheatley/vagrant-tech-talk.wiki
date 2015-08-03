@@ -5,7 +5,7 @@ This setup process is bandwidth intensive. prepare to be in a place with with fa
 also ensure you have plenty of hard disk space available, 20 GB should be adequate.
 
 Prepare for Lab:
-  go through the [Baseline Prep] (https://github.com/billwheatley/vagrant-tech-talk/wiki/Vagrant---VirtualBox-Base-Line)
+  go through the [Baseline Prep] (https://github.com/billwheatley/vagrant-tech-talk/wiki/Vagrant-VirtualBox-Baseline)
 
 if you have been a guinea pig and help us with early setup, update your artifacts from github and run vagrant provision again as slight changes may have been made.
 
