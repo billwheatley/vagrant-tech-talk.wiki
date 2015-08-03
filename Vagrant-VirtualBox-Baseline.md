@@ -74,6 +74,10 @@ _Take Note of the specific version of virtual box that is downloaded (ex: 4.3.30
 ### Fedora < 22 / RHEL / CentOS distro instructions
 All other RHEL based distos go [here](http://www.if-not-true-then-false.com/2010/install-virtualbox-with-yum-on-fedora-centos-red-hat-rhel/) for **VirtualBox** installation
 
+Also make sure you have the following packages installed (the instructions in the link lack some of these):
+
+`sudo yum install binutils gcc gcc-c++ make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms ruby-devel`
+
 ## Vagrant
 Install Vagrant
 
