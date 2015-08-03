@@ -28,6 +28,8 @@ Typically you are looking for a visualization security setting, it needs to be a
 If you fail to set this correctly you will get a cryptic error on your first **vagrant up**
 
 ## Tested Host OS'es
+The Following host OS'es have been tested with these instructions.  If you don't see your OS here don't fear many of the instructions are adaptable.
+
 * Fedora 22 (Bill)
 * Fedora 21 (Bill & Elliot), including a clean host OS install
 * OS X (Marshall - TBD)
@@ -132,7 +134,7 @@ If you get the gnome login prompt everything and no errors related to mounting w
 `vagrant`
 
 # Linux Host System Update Notice Before Lab
-It is recommended that once you have a working environment unless that you have serious need to update your host system (dnf upgrade or yum update) before the lab you hold off, especially with Fedora being upstream the host configuration is fragile and heavily relies on kernel versions syncing up with VirtualBox versions.  
+Once you have an environment up and running, Kernel upgrades on the Host and sometimes the guest can be problematic, see troubleshooting for more help
 
 # Troubleshooting 
 ## Fedora Host (or whatever distro) just upgraded my Kernel and now I can't 'vagrant up'
