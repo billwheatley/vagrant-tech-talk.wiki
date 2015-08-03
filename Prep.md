@@ -1,1 +1,1 @@
-Moved to [https://github.com/billwheatley/vagrant-tech-talk/wiki/Vagrant---VirtualBox-Base-Line](https://github.com/billwheatley/vagrant-tech-talk/wiki/Vagrant---VirtualBox-Base-Line)
+Moved to [https://github.com/billwheatley/vagrant-tech-talk/wiki/Vagrant-VirtualBox-Baseline](https://github.com/billwheatley/vagrant-tech-talk/wiki/Vagrant-VirtualBox-Baseline)
