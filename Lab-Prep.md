@@ -22,4 +22,4 @@ Those doing the lab in person in Richmond because of Internet bandwidth restrict
 
   Download [JBoss EAP](https://access.redhat.com/jbossnetwork/restricted/softwareDownload.html?softwareId=37393)
 
-  Download [Oracle JDK RPM](http://download.oracle.com/otn-pub/java/jdk/8u51-b16/jdk-8u51-linux-i586.rpm) 
+  Download [Oracle JDK RPM](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) 
