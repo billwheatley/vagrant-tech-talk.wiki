@@ -81,6 +81,19 @@ Also make sure you have the following packages installed (the instructions in th
 ## Vagrant
 Install Vagrant
 
+## RHEL 7.1
+It has been reported that RHEL does not have the Vagrant package in it's default yum repos
+
+### Manual RPM Install
+change to a temp dir
+
+`wget https://dl.bintray.com/mitchellh/vagrant/vagrant_1.7.4_x86_64.rpm`
+
+`rpm -i vagrant_1.7.4_x86_64.rpm`
+
+### Possibly Add a Yum Repo and install using Fedora 22 instructions
+There is a possibility you may be able to enable a repo through the subscription manager that has vagrant or even use a fedora repo, then you could install via yum. (Unfortunately I don't have a RHEL 7.1 env handy to test this, if you are a RHEL 7 user and figure this out let me know, thanks)
+
 ### Fedora 22 (or other RHEL based distro, use 'yum')
 `sudo dnf install vagrant`
 
