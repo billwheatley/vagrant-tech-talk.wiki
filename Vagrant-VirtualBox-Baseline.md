@@ -62,7 +62,7 @@ Run:
 
 _If you get a kernel upgrade reboot your machine and pick up here_
 
-`sudo dnf install binutils gcc gcc-c++ make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms ruby-devel`
+`sudo dnf install binutils gcc gcc-c++ make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms ruby-devel git`
 
 `sudo dnf install VirtualBox-4.3`
 
@@ -83,7 +83,7 @@ _If you get a kernel upgrade reboot your machine and pick up here_
 
 `sudo yum install epel-release`
 
-`sudo yum install binutils gcc gcc-c++ make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms ruby-devel`
+`sudo yum install binutils gcc gcc-c++ make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms ruby-devel git`
 
 `sudo yum install VirtualBox-4.3`
 
