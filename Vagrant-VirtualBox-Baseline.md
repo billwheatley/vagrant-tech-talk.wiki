@@ -34,7 +34,8 @@ The Following host OS'es have been tested with these instructions.  If you don't
 
 * Fedora 22 (Bill)
 * Fedora 21 (Bill & Elliot), including a clean host OS install
-* OS X (Marshall - Soon)
+* RHEL 7.2 (Bill)
+* OS X (Marshall)
 
 ## Virtual Box
 Install Virtual Box 4.3.x
@@ -71,7 +72,28 @@ _Take Note of the specific version of virtual box that is downloaded (ex: 4.3.30
 
 `sudo systemctl restart systemd-modules-load.service`
 
-### Fedora < 22 / RHEL / CentOS distro instructions
+### RHEL 7
+`cd /etc/yum.repos.d/`
+
+`sudo wget http://download.virtualbox.org/virtualbox/rpm/rhel/virtualbox.repo`
+
+`sudo yum update`
+
+_If you get a kernel upgrade reboot your machine and pick up here_
+
+`sudo yum install epel-release`
+
+`sudo yum install binutils gcc gcc-c++ make patch libgomp glibc-headers glibc-devel kernel-headers kernel-devel dkms ruby-devel`
+
+`sudo yum install VirtualBox-4.3`
+
+_Take Note of the specific version of virtual box that is downloaded (ex: 4.3.30)_
+
+`sudo usermod -a -G vboxusers yourUserName`
+
+`sudo systemctl restart systemd-modules-load.service`
+
+### Alternative: Fedora < 22 / RHEL / CentOS distro instructions
 All other RHEL based distos go [here](http://www.if-not-true-then-false.com/2010/install-virtualbox-with-yum-on-fedora-centos-red-hat-rhel/) for **VirtualBox** installation
 
 Also make sure you have the following packages installed (the instructions in the link lack some of these):
@@ -84,34 +106,28 @@ Install Vagrant
 ### Fedora 22 (or other RHEL based distro, use 'yum')
 `sudo dnf install vagrant`
 
-### RHEL 7.1
-It has been reported that RHEL does not have the Vagrant package in it's default yum repos
+### RHEL 7.2
 
+change to a temp dir ie:
 
-**Manual RPM Install**
+`cd ~/Downloads/` 
 
-change to a temp dir
+`wget https://releases.hashicorp.com/vagrant/1.7.4/vagrant_1.7.4_x86_64.rpm`
 
-`wget https://dl.bintray.com/mitchellh/vagrant/vagrant_1.7.4_x86_64.rpm`
+`sudo rpm -i vagrant_1.7.4_x86_64.rpm`
 
-`rpm -i vagrant_1.7.4_x86_64.rpm`
-
-
-**Possibly Add a Yum Repo and install using Fedora 22 instructions**
-
-There is a possibility you may be able to enable a repo with vagrant in it through the subscription manager or even use a fedora repo, then you could install via yum. (Unfortunately I don't have a RHEL 7.1 env handy to test this, if you are a RHEL 7 user and figure this out let me know, thanks)
 ### OS X / Windows 
 Install vagrant [here] (http://www.vagrantup.com/downloads.html)
 
 ## Download the Specific Extension Pack For your version of Virtual Box
-### VirtualBox-4.3 package in virtual box yum repo was on version 4.3.30 (8/2/2015)
+### VirtualBox-4.3 package in virtual box yum repo was on version 4.3.34 (12/1/2015)
 cd to a temp directory
 
-`wget http://download.virtualbox.org/virtualbox/4.3.30/Oracle_VM_VirtualBox_Extension_Pack-4.3.30.vbox-extpack`
+`wget http://download.virtualbox.org/virtualbox/4.3.34/Oracle_VM_VirtualBox_Extension_Pack-4.3.34.vbox-extpack`
 
-`sudo VBoxManage extpack install Oracle_VM_VirtualBox_Extension_Pack-4.3.30.vbox-extpack`
+`sudo VBoxManage extpack install Oracle_VM_VirtualBox_Extension_Pack-4.3.34.vbox-extpack`
 
-### Virtualbox version is something other then 4.3.30
+### Virtualbox version is something other then 4.3.34
 Find it the file with extension **.vbox-extpack** for your version by browsing for your version [here](http://download.virtualbox.org/virtualbox/) then select a .vbox-extpack file in that directory, you can adapt the instructions from above
 
 ## vagrant-vbguest plug-in
